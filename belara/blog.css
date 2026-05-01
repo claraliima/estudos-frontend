@@ -1,0 +1,537 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0a0218;
+}
+
+#p1{
+    height: 45vh;
+    background-image: url(h2_hero1.jpg);
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+}
+
+#header_p1{
+    height: 10vh;
+}
+
+#img_header{
+    /*logo*/
+    margin-top: 2vh;
+    margin-left: 10%;
+    vertical-align: middle;
+    margin-bottom: 2vh;
+}
+
+#anc_header1{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    margin-left: 40%;
+    font-family: "Questrial", sans-serif;
+}
+
+#anc_header2{
+    color: white;
+    text-decoration: none;
+    font-family: "Questrial", sans-serif;
+    font-size: 16px;
+    background-color: #D6A04C;
+    padding: 14px 24px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+#anc_header2:hover{
+    color: #D6A04C;
+    border: 1px #D6A04C solid;
+    background: none;
+    transition: 0.035s;
+}
+
+#txt-central_p1{
+    width: 641px;
+    height: 178px;
+    margin-top: 10vh;
+    margin-left: 20%;
+    position: relative;
+}
+
+#h1_central_p1{
+    margin-top: 19px;
+    font-family: "Cabin", sans-serif;
+    font-size: 60px;
+    color: #FFFFFF;
+    font-weight: 400;
+}
+
+#p_central_p1{
+    font-family: "Questrial", sans-serif;
+    font-size: 16px;
+    color: #FFFFFF;
+}
+
+#p2{
+    padding-top:5% ;
+    position: relative;
+    width: 100%;
+    height: 380VH;
+}
+
+.imgs{
+    width: 736px;
+    height: 368px;
+}
+
+.anc_blog{
+    font-size: 24px;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Cabin", sans-serif;
+}
+
+.anc_blog:hover{
+    color: #D6A04C;
+}
+
+.p_blog{
+    font-family: "Questrial", sans-serif;
+    font-size: 16px;
+    color: #FFFFFF;
+    margin-top: 3%;
+}
+
+.bloco{
+    display: inline-block;
+    height: 60vh;
+    background: none;
+    margin-top: 10%;
+}
+
+#div_left{
+    height: 400vh;
+    display: inline-block;
+    padding-left: 18%;
+    width: 50%;
+}
+
+.txt{
+    padding: 50px 30px 55px 35px ;
+    box-shadow: 0px 10px 20px 0px rgba(221,221,221,0.3);
+}
+
+#pags{
+    width: 40%;
+    display: inline-block;
+    height: 10vh;
+    background-color: aqua;
+    margin-left: 35%;
+    margin-top: 10%;
+}
+
+.li_pags a {
+    text-decoration: none;    
+    font-family: "Questrial", sans-serif;
+    font-size: 14px;
+    color: #D6A04C;
+}
+
+.li_pags{
+    list-style-type: none;
+    background-color: #FFFFFF;
+    border-color: #f0e9ff;
+    display: inline-block;
+}
+
+#div_right{
+    width: 25%;
+    height: 200vh;
+    display: inline-block;
+    margin-left: 65%;
+    margin-bottom: 100%;
+    position: absolute;
+    top: 160px;
+    left: -100px;
+
+}
+
+#div1_ri{
+    display: inline-block;
+    background-color: #fbf9ff;
+    height: 12vh;
+    width: 100%;
+    padding-top: 7%;
+    padding-left: 23%;
+    margin-bottom: 5%;
+}
+
+.btn1{
+    background-color: #D6A04C;
+    border: none;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-family: "Questrial", sans-serif;
+    width: 25%;
+    height: 5vh;
+    display: inline-block;
+}
+
+#caixapesquisa{
+    font-size: 16px;
+    border: 1px solid #f0e9ff;
+    font-family: "Questrial", sans-serif;
+    width: 72%;
+    height:5vh ;
+    padding-left: 2%;
+}
+
+#div_search{
+    width: 70%;
+    background-color: #D6A04C;
+    display: inline-block;
+    height: 5vh;
+}
+
+#div2_ri{
+    width: 100%;
+    height: 50vh;
+    background-color:#fbf9ff ;
+    display: inline-block;
+    margin-bottom: 5%;
+    text-align: center;
+}
+
+#txt_div2_ri{
+    display: inline-block;
+    width: 80%;
+    height: 40vh;
+    text-align: left;
+    margin-top: 8%;
+}
+
+.h4_div2{
+    font-size: 20px;
+    color: #000000;
+    font-family: "Cabin", sans-serif;
+    margin-bottom: 3%;
+    padding-bottom: 5%;
+    border-bottom:1px solid #f0e9ff ;
+}
+
+#ul_div2{
+    list-style-type: none;
+    padding: 0;
+}
+
+.li_div2{
+    font-size: 16px;
+    font-family: "Questrial", sans-serif;
+    color: #212529;
+    padding-top: 4%;
+    padding-bottom: 5%;
+    border-bottom:1px solid #f0e9ff ;
+}
+
+.item_especial{
+    border: none;
+}
+
+#div3_right{
+    background-color: #fbf9ff;
+    width: 100%;
+    height: 60vh;
+    display: inline-block;
+    margin-bottom: 5%;
+    text-align: center;
+}
+
+#txt_div3_right{
+    display: inline-block;
+    width: 80%;
+    height: 55vh;
+    margin-top: 5%;
+    text-align: left;
+}
+
+.bloco_fts_div3{
+    display: inline-block;
+    width: 80%;
+    margin-bottom: 7%;
+}
+
+.txt_blocos{
+    display: inline-block;
+    position: absolute;
+    padding: 15px 20px;
+}
+
+.h3_div3{
+    font-size: 16px;
+    color: #000000;
+    font-family: "Cabin", sans-serif;
+    padding-bottom: 5%;
+}
+
+.p_div3{
+    font-size: 14px;
+    color: #545454;
+    font-family: "Questrial", sans-serif;
+}
+
+.imgs_bloco_fts{
+    position: relative;
+}
+
+.bloco_especial{
+    margin-top: 5%;
+}
+
+#div4_right{
+    background-color: #fbf9ff;
+    width: 100%;
+    height: 24vh;
+    display: inline-block;
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+
+#ul_div4{
+    width: 100%;
+    height: 15vh;
+    padding-left: 2%;
+    list-style-type: none ;
+    text-align: left;
+}
+
+#txt_div4_ri{
+    text-align: left;
+    width: 80%;
+    margin-left: 5%;
+    margin-top: 5%;
+    height: 20vh;
+    display: inline-block;
+}
+
+.li_div4{
+    font-size: 13px;
+    color: #D6A04C;
+    font-family: "Questrial", sans-serif;
+    display: inline-block;
+    background-color: #FFFFFF;
+    border: 1px solid #D6A04C;
+    margin-left: 5%;
+    margin-top: 3%;
+    padding: 4px 20px;
+}
+
+#div5_right{
+    width: 100%;
+    background-color: #fbf9ff;
+    height: 35vh;
+    display: inline-block;
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+#txt_div5_ri{
+    width: 80%;
+    height: 30vh;
+    text-align: left;
+    display: inline-block;
+    margin-top: 5%;
+}
+
+#ul_div5{
+    list-style-type: none;
+    padding-left: 7%;
+    width: 100%;
+    height: 40vh;
+}
+
+.li_div5{
+    display: inline-block;
+    margin-top: 3%;
+    padding: 1px 5px;
+}
+
+#ul_div5 img{
+    width: 90px;
+    height: 90px;
+}
+
+#div6_right{
+    width: 100%;
+    height: 30vh;
+    display: inline-block;
+    background-color: #fbf9ff;
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+#txt_div6_ri{
+    width: 80%;
+    height: 24vh;
+    display: inline-block;
+    margin-top: 7%;
+    text-align: left;
+}
+
+#input_div6{
+    border: none;
+    background-color: #FFFFFF;
+    font-size: 13px;
+    color: #999999;
+    width: 95%;
+    height: 5vh;
+    margin-left: 2%;
+    margin-top: 5%;
+    font-family: "Questrial", sans-serif;
+    border-color: #fbf9ff ;
+    padding-left: 5%;
+}
+
+#btn_div6{
+    background-color: #FFFFFF;
+    font-size: 14px;
+    color: #D6A04C;
+    font-family: "Cabin", sans-serif;
+    border: 1px solid #D6A04C;
+    margin-left: 2%;
+    margin-top: 5%;
+    padding: 18px 54px;
+    width: 95%;
+}
+
+#p3{
+    background-color: #212529;
+    height: 50vh;
+}
+
+.h3s_p7{
+    font-size: 20px;
+    color: #FFFFFF;
+    font-family: "Cabin", sans-serif;
+    margin-bottom: 6%;
+}
+
+.item_lista a{
+    text-decoration: none;
+    color: #E9E3D9;
+    font-size: 16px;
+    font-family: "Questrial", sans-serif;
+    line-height: 3;
+}
+
+#lista1, #lista2{
+    display: inline-block;
+    margin-left: 5%;
+    width: 15%;
+    margin-top: 6%;
+}
+#lista1{
+    position: absolute;
+    right: 55%;
+}
+#lista2{
+    position: absolute;
+    left: 40%;
+}
+
+
+.uls_index{
+    list-style-type: none;
+    padding: 0;
+}
+
+#input{
+    display: inline-block;
+    width: 30%;
+    height: 20vh;
+    position: absolute;
+    left: 70%;
+    margin-top: 5%;
+}
+
+#p_input{
+    color: #a4a6ae;
+    font-size: 16px;
+    font-family: "Questrial", sans-serif;
+    margin-bottom: 5%;
+}
+
+#caixa_input{
+    height: 5vh;
+    background-color: #FFFFFF;
+    display: inline-block;
+    width: 50%;
+    position: relative;
+}
+
+#enter_input{
+    border: none;
+    padding: 10px 20px;
+}
+
+#info_belara{
+    width: 100%;
+    height: 40vh;
+    display: inline-block;
+    padding-left: 18%;
+}
+
+#copy_right{
+    height: 10vh;
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+}
+
+#div_copy_txt{
+    width: 60%;
+    display: inline-block;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#copy_txt{
+    margin-top: 4%;
+    color: #a4a6ae;
+    font-size: 16px;
+    font-family: "Questrial", sans-serif;
+    position: relative;
+}
+
+#colorlib{
+    text-decoration: none;
+    color: #D6A04C;
+    font-size: 16px;
+    font-family: "Questrial", sans-serif;
+    position: absolute;
+    left: 64%;
+}
+
+#logo_p7{
+    width: 132px;
+    height: 48px;
+    position: relative;
+    margin-top: 8%;
+}
+
+#btn_index{
+    display: inline-block;
+    width: 13%;
+    background-color: #D6A04C;
+    height: 5vh;
+    position: absolute;
+    text-align: center;
+    padding-top: 2%;
+}
+
+#btn_index_in{
+    background-color: #D6A04C;
+    border: none;
+}

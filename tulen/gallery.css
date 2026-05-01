@@ -1,0 +1,327 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#p1{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 90px 1fr;
+}
+
+#menu{
+    grid-column: 1/2;
+}
+
+#linhas_menu{
+    background-color: #0f0f0f;
+    width: 4.7%;
+    height: 7.5vh;
+    position: absolute;
+}
+
+#linhas_menu > svg{
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    fill: white;
+}
+#check{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 100;
+    opacity: 0;
+}
+
+aside{
+    height: 100vh;
+    width: 270px;
+    background-color: #ffffff;
+    position: absolute;
+    left: -270px;
+    top: 0;
+    transition: 0.5s;
+    z-index: 5;
+}
+
+#check:checked~aside{
+    left: 0;
+}
+
+#part_sup_aside{
+    display: flex;
+    width: 100%;
+    height: 10vh;
+}
+
+#seta_sup{
+    background-color: #0f0f0f;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo_sup{
+    background-color: #2916e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 100%;
+}
+
+#ul_aside{
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    height: 50vh;
+    margin-top: 85%;
+}
+
+#ul_aside a{
+    text-decoration: none;
+    color: #b2b2b2;
+    font-size: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#a_especial{
+    color: #2916e0;
+}
+
+#ul_aside a:hover{
+    color: #2916e0;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+}
+
+#icones_aside{
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+#txt_aside{
+    text-align: center;
+    margin-top: 8%;
+}
+
+#txt_aside p{
+    color: #636363;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.8;
+    font-weight: 500;
+}
+
+#txt_aside a{
+    text-decoration: none;
+    color: #B2B2B2;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    transition: 0.3s;
+}
+
+#txt_aside a:hover{
+    color: #2916e0;
+}
+
+#icones_menu{
+    background-color: #ffffff;
+    display: flex;
+    height: 90vh;
+}
+
+#txt_icones{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   width: 100%;
+}
+
+#txt_icones>svg{
+    margin-top: 50px;
+}
+
+#sect_mae{
+    display: grid;
+    grid-template-rows: 70px 1fr;
+}
+
+#header_gallery{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-around;
+    position: fixed;
+    background-color: #ffffff;
+    height: 8vh;
+}
+
+#header_gallery h4{
+    color: #252525;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#ul_header{
+    list-style-type: none ;
+    display: flex;
+    align-self: center;
+    gap: 15%;
+}
+
+.il_header{
+    color: #252525;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+}
+
+#section_gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 0.7%;
+    height: 150vh;
+    margin-top: 4%;
+}
+
+#img_mulher{
+    grid-column: 1/3;
+    grid-row: 1/3;
+    background-image: url(1.jpg.webp);
+}
+
+#img_carro{
+    grid-column: 3/4;
+    grid-row: 1/2;
+    background-image: url(2.jpg) ;
+}
+
+#img_fone{
+    grid-column: 4/5;
+    grid-row: 1/2;
+    background-image: url(3.jpg);
+}
+
+#img_uva{
+    grid-column: 5/6;
+    grid-row: 1/3;
+    background-image: url(4.jpg);
+}
+
+#img_casas{
+    grid-column: 3/5;
+    grid-row: 2/4;
+    background-image: url(3blog.jpg);
+}
+
+#img_iguana{
+    grid-column: 1/3;
+    grid-row: 3/4;
+    background-image: url(6blog.jpg);
+}
+
+#img_macarron{
+    grid-column: 5/6;
+    grid-row: 3/4;
+    background-image: url(7.jpg);
+}
+
+#img_laranja{
+    grid-column: 1/2;
+    grid-row: 4/5;
+    background-image: url(8.jpg);
+    margin-bottom: 5%;
+}
+
+#img_chapeu{
+    grid-column: 2/3;
+    grid-row: 4/5;
+    background-image: url(9.jpg);
+    margin-bottom: 5%;
+}
+
+#img_mar{
+    grid-column: 3/5;
+    grid-row: 4/5;
+    background-image: url(10.jpg);
+    margin-bottom: 3%;
+}
+
+#img_mao{
+    grid-column: 5/6;
+    grid-row: 4/5;
+    background-image: url(11.jpg);
+    margin-bottom: 5%;
+}
+
+.divs_class_gallery{
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+#especial_li{
+    color: #2916e0;
+}
+
+.txt_gallery{
+    display: flex;
+    opacity: 0;
+    transition: 0.3s;
+    position: absolute;
+    z-index: 2;
+    bottom: 0;
+    width: 100%;
+    left: 5%;
+    margin-bottom: 5%;
+}
+
+.txt_gallery img{
+    border-radius: 50%;
+}
+
+.txt_gallery:hover{
+    opacity: 1;
+}
+
+ .txt_gallery::after{
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.8211659664) 0%, rgba(0, 0, 0, 0) 94%);
+    content: "";
+} 
+
+.txt_gallery h6{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-left: 2%;
+    margin-top: 3%;
+}
+
+/* .preto{
+
+} */

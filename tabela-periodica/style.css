@@ -1,0 +1,84 @@
+table{
+    height:98vh;
+    width: 100%;
+    text-align: center;
+    border: 1px solid black;
+    position: relative;
+}
+
+
+.exibicao{
+    position: absolute;
+    left: 30%;
+    top: 10%;
+    opacity: 0;
+    width: 200px;
+    height: auto;
+    border: 1px solid black;
+    transition: 0.5s ease;
+    text-align: center;
+}
+
+.nãometal:hover .exibicao,
+.metaisalcalinos:hover .exibicao,
+.semimetais:hover .exibicao,
+.acti:hover .exibicao,
+.metaisterrosos:hover .exibicao,
+.halogenios:hover .exibicao,
+.gases:hover .exibicao,
+.transicao:hover .exibicao,
+.lanta:hover .exibicao,
+.outros:hover .exibicao{
+    opacity: 1;
+    background-color: bisque;
+}
+
+
+
+.atomico {
+    text-align: left;
+}
+
+.nãometal{
+    background-color:#B3D76A ;
+}
+
+.metaisalcalinos{
+    background-color:#F5C95E ;
+}
+
+.metaisterrosos{
+    background-color:#EFE55B;
+}
+
+.transicao{
+    background-color: #F2B0B0;
+}
+
+.semimetais{
+    background-color: #78C9B9;
+}
+
+.halogenios{
+    background-color: #B2e4f5;
+}
+
+.gases{
+    background-color: #74b2e1;
+}
+
+.outros{
+    background-color: #a4cbd3;
+}
+
+.lanta{
+    background-color: #9ddfe0;
+}
+
+.acti{
+    background-color: #e5b3dd ;
+}
+
+#tabela2{
+    height: 90px;
+}

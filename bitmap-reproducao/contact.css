@@ -1,0 +1,299 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    margin:0;
+    background-color: #ffffff;
+}
+
+#p1{
+    background-image: url(home-banner.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 40vh;
+    background-blend-mode: multiply;
+}
+
+#header_p1{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+#header_p1 img{
+    width: 118px;
+    height: 29px;
+    margin-left: 25%;
+}
+
+#ul_header2{
+    display: flex;
+    justify-content: flex-end;
+}
+
+#ul_header1{
+    width: 60%;
+    display: flex;
+}
+
+.op_especial{
+    color: #fcdc00;
+}
+
+.li_opcoes{
+    list-style-type: none;
+    margin-right: 40px;
+}
+
+.li_opcoes :hover{
+    color: #fcdc00;
+}
+
+.opcoes_header{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 12px;
+    font-family: "Poppins", sans-serif;
+}
+
+#txt_services_p1{
+    display: flex;
+    justify-content: center;
+    height: 20vh;
+}
+
+#txt_services_p1 h2{
+    color: #ffffff;
+    font-size: 48px;
+    font-family: "Poppins", sans-serif;
+    margin-top: 4%;
+    position: relative;
+}
+
+#ps_services_p1{
+    display: block;
+    position: absolute;
+    top: 27%;
+}
+
+.a1_p1{
+    text-decoration: none;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    color: #ffffff;
+}
+
+.a1_p1 :hover{
+    color: #fcdc00;
+}
+
+#p2{
+    width: 100%;
+    height: 136vh;
+}
+
+#sect1_p2{
+    height: 90vh;
+    padding-top: 5%;
+}
+
+#maps_p2{
+    text-align: center;
+}
+
+#forms_p2{
+    display: flex;
+    justify-content: center;
+    margin-top: 2%;
+}
+
+#form1, #form2, #form3{
+    margin-right: 7%;
+}
+
+.infos_form1{
+    width: 100%;
+    margin-bottom: 2%;
+    position: relative;
+}
+
+.icon_p2{
+    position: absolute;
+    left: 24%;
+}
+
+.h6_infos{
+    color: #222222;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.ps_infos{
+    color: #777777;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    margin-bottom: 5%;
+}
+
+.inputs_form2{
+    margin-bottom: 4%;
+    border: 1px solid #eeeeee;
+    padding-left: 2%;
+}
+
+.inputs_form2 input{
+    border: none;
+    font-size: 13px;
+    font-family: "Poppins", sans-serif;
+    width: 200%;
+    height:3vh ;
+}
+
+#input_form3 textarea{
+    color: #999;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    border: 1px solid #eeeeee;
+    height: 9vh;
+    width: 200%;
+}
+
+#btn_form3 button{
+    background-color: #fcdc00;
+    border: none;
+    color: #222222;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    text-transform: uppercase;
+    font-weight: 600;
+    width: 90%;
+    height: 4vh;
+}
+
+#btn_p4{   
+    background-color: #fcdc00;
+    padding: 10px 28px;
+    width: 15%;
+    height: 5vh;
+    display: flex;
+}
+
+#a_btn_p4{
+    text-decoration: none;
+    color: #222222;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+#sect2_p4{
+    text-align: center;
+}
+
+#imgs_sect{
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+#div_imgs_p4{
+    display: flex;
+}
+
+#centralizador{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#p5{
+    background-color: #04091e;
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content:space-around ;
+    align-items: center;
+}
+
+#rodape_about{
+    width: 25%;
+    height: 20vh;
+    margin-left: 12%;
+}
+
+.h3s_p5{
+    color: #ffffff;
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    padding-bottom: 8%;
+}
+
+.ps_p5{
+    color: #777777;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    line-height: 2;
+}
+
+.p_especial_p5{
+    margin-top: 5%;
+}
+
+#rodape_about a{
+    text-decoration: none;
+    color: #fcdc00;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+}
+
+#rodape_newsletter{
+    height: 20vh;
+    width: 25%;
+}
+
+#div_input_p5{
+    background-color: #f9f9ff;
+    margin-top: 5%;
+    height: 4vh;
+    display: flex;
+}
+
+#div_input_p5 input{
+    border: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: #cccccc;
+    background-color: #f9f9ff;
+    padding-left: 4%;
+    font-weight: 200;
+    width: 95%;
+}
+
+#btn_input{
+    background-color: #fcdc00;
+    border: none;
+}
+
+#rodape_follow{
+    width: 25%;
+    height: 20vh;
+}
+
+#ul_icones_rodape{
+    padding: 0;
+    display: flex;
+    list-style-type: none;
+    margin-top: 5%;
+}
+
+.li_icons{
+    margin-right: 3%;
+}

@@ -1,0 +1,328 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#p1{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    height: 117vh;
+}
+
+#menu{
+    grid-column: 1/2;
+}
+
+#linhas_menu{
+    background-color: #0f0f0f;
+    width: 5%;
+    height: 8vh;
+    position: absolute;
+}
+
+#linhas_menu > svg{
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    fill: white;
+}
+
+#check{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 100;
+    opacity: 0;
+}
+
+aside{
+    height: 100vh;
+    width: 270px;
+    background-color: #ffffff;
+    position: absolute;
+    left: -270px;
+    top: 0;
+    transition: 0.5s;
+    z-index: 5;
+}
+
+#check:checked~aside{
+    left: 0;
+}
+
+#part_sup_aside{
+    display: flex;
+    width: 100%;
+    height: 10vh;
+}
+
+#seta_sup{
+    background-color: #0f0f0f;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo_sup{
+    background-color: #2916e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 100%;
+}
+
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#ul_aside{
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    height: 50vh;
+    margin-top: 85%;
+}
+
+#ul_aside a{
+    text-decoration: none;
+    color: #b2b2b2;
+    font-size: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#a_especial{
+    color: #2916e0;
+}
+
+#ul_aside a:hover{
+    color: #2916e0;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+}
+
+#icones_aside{
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+#txt_aside{
+    text-align: center;
+    margin-top: 8%;
+}
+
+#txt_aside p{
+    color: #636363;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.8;
+    font-weight: 500;
+}
+
+#txt_aside a{
+    text-decoration: none;
+    color: #B2B2B2;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    transition: 0.3s;
+}
+
+#txt_aside a:hover{
+    color: #2916e0;
+}
+
+#icones_menu{
+    background-color: #ffffff;
+    display: flex;
+    height: 90vh;
+}
+
+#txt_icones{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+
+#txt_icones>svg{
+    margin-top: 50px;
+}
+
+#grid_blog{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 1fr 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr 1fr;
+    width: 100%;
+    margin-bottom: 0.5%;
+    gap: 0.5%;
+}
+
+#grid_blog div{
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+.div_textosgrande{
+    position: absolute;
+    top: 60%;
+}
+
+.div_textosmedio{
+    position: absolute;
+    top: 45%;
+}
+
+.div_textospeque{
+    position: absolute;
+    top: 20%;
+}
+
+
+#fone{
+    background-image: url(3.jpg) ;
+    grid-column: 1/2;
+    grid-row: 1/4;
+}
+
+#macarron{
+    background-image: url(7.jpg);
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+
+#mao{
+    background-image: url(11.jpg);
+    grid-column: 3/4;
+    grid-row: 1/4;
+}
+
+#autofalante{
+    background-image: url(4blog2.jpg);
+    grid-column: 4/5;
+    grid-row: 1/3;
+}
+
+#chapeu{
+    background-image: url(9.jpg);
+    grid-column: 5/6;
+    grid-row: 1/4;
+}
+
+#iguana{
+    background-image: url(6blog.jpg);
+    grid-column: 1/2;
+    grid-row: 4/6;
+}
+
+#mulher{
+    background-image: url(1.jpg.webp);
+    grid-column: 2/3;
+    grid-row: 2/5;
+}
+
+#casas{
+    background-image: url(3blog.jpg);
+    grid-column: 3/4;
+    grid-row: 4/7;
+}
+
+#mao2{
+    background-image: url(1.jpg);
+    grid-column: 4/5;
+    grid-row: 3/5;
+}
+
+#cachorro{
+    background-image: url(2.jpg.webp);
+    grid-column: 5/6;
+    grid-row: 4/6;
+}
+
+#mar{
+    background-image: url(10.jpg);
+    grid-column: 1/2;
+    grid-row: 6/8;
+}
+
+#laranja{
+    background-image: url(8.jpg);
+    grid-column: 2/3;
+    grid-row: 5/8;
+}
+
+#boca{
+    background-image: url(13.jpg);
+    grid-column: 3/4;
+    grid-row: 7/8;
+}
+
+#suco{
+    background-image: url(14.jpg);
+    grid-column: 4/5;
+    grid-row: 5/8 ;
+}
+
+#uva{
+    background-image: url(4.jpg);
+    grid-column: 5/6;
+    grid-row: 6/8;
+}
+
+#macarron, #mao2{
+    background-position: top ;
+}
+
+.boxs_in_divs{
+    color: #2916e0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    background-color: #ffffff;
+    display: inline-block;
+    padding: 4px 20px;
+    border-radius: 2px;
+    margin-left: 5%;
+    margin-top: 5%;
+}
+
+.div_data{
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    font-size: 13px;
+    margin-bottom: 1%;
+}
+
+.txt_divs{
+    padding: 10px 30px;
+}
+
+.txt_divs a{
+    text-decoration: none;
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    font-size: 20px;
+    font-weight: 600;
+}
+
