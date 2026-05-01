@@ -9,7 +9,7 @@ body{
 
 #p1{
     height: 45vh;
-    background-image: url(h2_hero1.jpg);
+    background-image: url(assets/h2_hero1.jpg);
     background-size: cover;
     background-color: rgba(0, 0, 0, 0.5);
     background-blend-mode: multiply;
