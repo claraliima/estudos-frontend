@@ -59,5 +59,3 @@ Acompanhe minha evolução em outros repositórios:
 
 - 🤖 [Classificacao_Leads](https://github.com/claraliima/Classificacao_Leads) — Automação com n8n e OpenAI
 - 🤖 [n8n-waha-whatsapp-bot](https://github.com/claraliima/n8n-waha-whatsapp-bot) — Bot de WhatsApp com IA
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/clara-lima-36987a34a)
